@@ -1,0 +1,30 @@
+{
+  "model": "baseline",
+  "parameters": 356810,
+  "best_epoch": 18,
+  "best_val_accuracy": 0.7652,
+  "epochs_run": 20,
+  "training_seconds": 53.762996099999995,
+  "config": {
+    "command": "train",
+    "model": "all",
+    "data": "data",
+    "output": "results",
+    "epochs": 20,
+    "batch_size": 256,
+    "lr": 0.001,
+    "seed": 20261207,
+    "patience": 0,
+    "device": "cuda",
+    "threads": 4,
+    "image": null
+  },
+  "environment": {
+    "python": "3.8.8rc1",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "torch": "2.0.1+cu118",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "threads": 4
+  }
+}

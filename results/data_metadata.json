@@ -1,0 +1,77 @@
+{
+  "seed": 20261207,
+  "train": 45000,
+  "validation": 5000,
+  "test": 10000,
+  "train_per_class": 4500,
+  "validation_per_class": 500,
+  "test_per_class": 1000,
+  "split_sha256": "d09732cb283d665b42bcd3e81690ea6e62d0d5318588c5f6f590ac3adda46f61",
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "normalization_mean": [
+    0.4914,
+    0.4822,
+    0.4465
+  ],
+  "normalization_std": [
+    0.247,
+    0.2435,
+    0.2616
+  ],
+  "source": {
+    "provider": "uoft-cs/cifar10",
+    "format": "Parquet PNG bytes to uint8 RGB; no resizing",
+    "files": {
+      "train": {
+        "url": "https://hf-mirror.com/datasets/uoft-cs/cifar10/resolve/main/plain_text/train-00000-of-00001.parquet",
+        "parquet_sha256": "8428b53a88a11ac374111006708df51469e315a22ac6d66470afd9c78d2ae883",
+        "pixels_sha256": "c5b8e1d062f7373a5bc758689b1b9c2a7caf093109b95ceb98cecaf2bd266807",
+        "labels_sha256": "d6d2fe5c7528f766adb2e13bf983d1e4707936c06b4ccf240ef3d2dcd72c986d",
+        "count": 50000,
+        "first_10_labels": [
+          0,
+          6,
+          0,
+          2,
+          7,
+          2,
+          1,
+          2,
+          4,
+          1
+        ]
+      },
+      "test": {
+        "url": "https://hf-mirror.com/datasets/uoft-cs/cifar10/resolve/main/plain_text/test-00000-of-00001.parquet",
+        "parquet_sha256": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de",
+        "pixels_sha256": "f9b1e2130bab680db56eb06d886f7f1ad0f1183907ceff4659d1735c890f5b04",
+        "labels_sha256": "cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb",
+        "count": 10000,
+        "first_10_labels": [
+          3,
+          8,
+          8,
+          0,
+          6,
+          6,
+          1,
+          6,
+          3,
+          1
+        ]
+      }
+    },
+    "training_order": "Parquet row order (different from torchvision batch order)"
+  }
+}

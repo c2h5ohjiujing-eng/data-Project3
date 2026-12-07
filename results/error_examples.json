@@ -1,0 +1,50 @@
+[
+  {
+    "index": 9349,
+    "true": "truck",
+    "predicted": "airplane",
+    "confidence": 0.997033953666687
+  },
+  {
+    "index": 5511,
+    "true": "cat",
+    "predicted": "frog",
+    "confidence": 0.996222734451294
+  },
+  {
+    "index": 9960,
+    "true": "bird",
+    "predicted": "airplane",
+    "confidence": 0.995322048664093
+  },
+  {
+    "index": 2226,
+    "true": "bird",
+    "predicted": "frog",
+    "confidence": 0.9944093823432922
+  },
+  {
+    "index": 6723,
+    "true": "dog",
+    "predicted": "horse",
+    "confidence": 0.9942836165428162
+  },
+  {
+    "index": 24,
+    "true": "dog",
+    "predicted": "deer",
+    "confidence": 0.9938836693763733
+  },
+  {
+    "index": 4744,
+    "true": "frog",
+    "predicted": "airplane",
+    "confidence": 0.9937551021575928
+  },
+  {
+    "index": 683,
+    "true": "ship",
+    "predicted": "airplane",
+    "confidence": 0.9936351776123047
+  }
+]

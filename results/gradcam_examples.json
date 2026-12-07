@@ -1,0 +1,11 @@
+{
+  "indices": [
+    0,
+    1,
+    9349,
+    5511
+  ],
+  "target": "predicted class",
+  "layer": "features[-3] (last SE output, 8x8)",
+  "overlay_alpha": 0.45
+}

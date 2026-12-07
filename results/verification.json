@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "45,000/5,000 disjoint complete split and SHA-256 verified",
+    "Each class has exactly 4,500 training and 500 validation samples",
+    "baseline: all 10,000 predictions, probabilities, confusion counts, class accuracy and selected epoch agree",
+    "improved: all 10,000 predictions, probabilities, confusion counts, class accuracy and selected epoch agree",
+    "PDF is exactly five pages; identity, results and clickable repository address verified"
+  ],
+  "pdf_sha256": "a122a645a047781468a2ac295a32eb165353a4d3e0e1a026c0243d46eae7f06e",
+  "remote_repository": "User will upload manually; repository address is supplied in the local report"
+}
